@@ -1,0 +1,24 @@
+# =============================================================
+# 录课快剪 Windows 桌面应用 - Python 运行时依赖清单
+# 目标 Python 版本：3.11 x64
+# 说明：所有依赖均需可被 PyInstaller onedir 稳定打包
+# =============================================================
+
+# --- 前端窗口 / WebView2 承载 ---
+pywebview==5.1
+# pywebview 在 Windows 上依赖 pythonnet / clr_loader 走 EdgeChromium 后端
+pythonnet==3.0.3
+
+# --- OBS obs-websocket v5 客户端 ---
+websockets==12.0
+
+# --- 系统托盘 / 图标处理 ---
+pystray==0.19.5
+Pillow==10.4.0
+
+# --- Windows 平台特性：Toast 通知、进程优先级、事件回环 ---
+pywin32==306
+
+# --- 单元测试与端到端自测 ---
+pytest==8.2.2
+pytest-asyncio==0.23.7

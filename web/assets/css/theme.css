@@ -1,0 +1,135 @@
+/* 主题色板：暗色优先，遵循系统 prefers-color-scheme。 */
+:root {
+    color-scheme: dark light;
+    --bg-app: #111418;
+    --bg-panel: #1a1f26;
+    --bg-panel-2: #232a33;
+    --bg-input: #10141a;
+    --border: #2c333d;
+    --border-strong: #3a4552;
+    --text-primary: #e6ebf2;
+    --text-secondary: #a0aab8;
+    --text-muted: #6a7482;
+    --accent: #4a9eff;
+    --accent-hover: #6cb0ff;
+    --success: #3ddc84;
+    --warning: #f7b955;
+    --danger: #ff5b5b;
+    --tab-active: #4a9eff;
+    --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.35);
+    --radius: 8px;
+    --radius-sm: 5px;
+    --font-sans: "Segoe UI", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    --font-mono: "Cascadia Code", "Consolas", "Menlo", monospace;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg-app: #f4f6fa;
+        --bg-panel: #ffffff;
+        --bg-panel-2: #eef1f6;
+        --bg-input: #ffffff;
+        --border: #dfe4ec;
+        --border-strong: #c4ccd6;
+        --text-primary: #1a1f26;
+        --text-secondary: #4a5563;
+        --text-muted: #8a94a1;
+        --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background: var(--bg-app);
+    font-size: 14px;
+    overflow: hidden;
+}
+
+button {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: inherit;
+    color: var(--text-primary);
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 6px 10px;
+    outline: none;
+    transition: border-color 0.15s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--accent);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-panel-2);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    transition: background 0.15s, border-color 0.15s;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: var(--border);
+    border-color: var(--border-strong);
+}
+
+.btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+.btn-danger {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: #fff;
+}
+
+.btn-warn {
+    background: var(--warning);
+    border-color: var(--warning);
+    color: #1a1f26;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+.btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}

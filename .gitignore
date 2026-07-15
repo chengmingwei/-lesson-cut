@@ -1,0 +1,45 @@
+# ================= Python =================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ================= 构建产物 =================
+build/
+dist/
+*.spec.bak
+LessonCut/
+
+# ================= 文档与工具目录 =================
+documents/
+.qoder/
+
+# ================= FFmpeg 二进制（构建前放置，不入库） =================
+vendor/ffmpeg/bin/*.exe
+vendor/ffmpeg/bin/*.dll
+
+# ================= IDE / 编辑器 =================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ================= 运行时输出 =================
+logs/
+*.log
+tmp/
+*.tmp
+*.tmp.mp4
+
+# ================= 系统 =================
+Thumbs.db
+.DS_Store

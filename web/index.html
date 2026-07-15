@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>录课快剪 LessonCut</title>
+    <link rel="stylesheet" href="assets/css/theme.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+</head>
+<body>
+    <div id="app" class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <span class="logo-dot"></span>
+                <span class="brand-title">录课快剪</span>
+                <span class="brand-sub">LessonCut</span>
+            </div>
+            <div class="status-cluster">
+                <div class="status-chip" id="obs-status" data-state="unknown">
+                    <span class="dot"></span>
+                    <span class="label">OBS: 未知</span>
+                </div>
+                <div class="status-chip" id="rec-status" data-state="stopped">
+                    <span class="dot"></span>
+                    <span class="label">未录制</span>
+                </div>
+                <div class="status-chip" id="ffmpeg-status" data-state="unknown">
+                    <span class="dot"></span>
+                    <span class="label">FFmpeg: 检测中</span>
+                </div>
+            </div>
+        </header>
+
+        <nav class="tab-bar" role="tablist">
+            <button class="tab" data-view="timer" role="tab" aria-selected="true">定时录制</button>
+            <button class="tab" data-view="crop" role="tab">裁剪</button>
+            <button class="tab" data-view="compose" role="tab">合成</button>
+            <button class="tab" data-view="watermark" role="tab">水印</button>
+            <button class="tab" data-view="compress" role="tab">压缩</button>
+            <button class="tab" data-view="settings" role="tab">设置</button>
+        </nav>
+
+        <main class="view-container" id="view-container">
+            <section class="view" data-view="timer"></section>
+            <section class="view" data-view="crop" hidden></section>
+            <section class="view" data-view="compose" hidden></section>
+            <section class="view" data-view="watermark" hidden></section>
+            <section class="view" data-view="compress" hidden></section>
+            <section class="view" data-view="settings" hidden></section>
+        </main>
+
+        <footer class="queue-bar">
+            <div class="queue-title">任务队列</div>
+            <div class="queue-list" id="queue-list">
+                <div class="queue-empty">当前没有渲染任务</div>
+            </div>
+        </footer>
+
+        <div class="toast-host" id="toast-host" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
