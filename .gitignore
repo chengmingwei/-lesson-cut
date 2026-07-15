@@ -21,6 +21,7 @@ LessonCut/
 # ================= 文档与工具目录 =================
 documents/
 .qoder/
+installer/
 
 # ================= FFmpeg 二进制（构建前放置，不入库） =================
 vendor/ffmpeg/bin/*.exe
