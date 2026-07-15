@@ -129,3 +129,17 @@ pytest -q
   ![多视频合成](https://foruda.gitee.com/images/1784082199560242700/25dd6626_337375.png)
   ![设置与OBS连接](https://foruda.gitee.com/images/1784082230924994452/75f6e252_337375.png)
   ![OBS_服务器设置](https://foruda.gitee.com/images/1784082283621059438/a3b595ba_337375.png)
+
+
+
+### 开源不易，一杯奶茶钱助我继续创作的动力：
+
+
+
+| <img src="D:\cmw\work_space\qoder_dev\lesson-cut\prod_pics\支付宝收款码.jpg" style="zoom:25%;" /> | <img src="D:\cmw\work_space\qoder_dev\lesson-cut\prod_pics\猴哥AI_微信收款码.jpg" style="zoom:25%;" /> |
+| :----------------------------------------------------------: | :----------------------------------------------------------- |
+
+## 实时关注了解软件最新动态，扫码加WX: wx_hougeai ，备注：录课快剪。
+
+<img src="D:\cmw\work_space\qoder_dev\lesson-cut\prod_pics\猴哥AI微信号.png" style="zoom:25%;" />
+
