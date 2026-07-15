@@ -136,9 +136,9 @@ pytest -q
 
 
 
-| ![支付宝收款码](prod_pics/%E6%94%AF%E4%BB%98%E5%AE%9D%E6%94%B6%E6%AC%BE%E7%A0%81.jpg) | ![微信收款码](prod_pics/%E7%8C%B4%E5%93%A5AI_%E5%BE%AE%E4%BF%A1%E6%94%B6%E6%AC%BE%E7%A0%81.jpg) |
+| <img src="prod_pics/%E6%94%AF%E4%BB%98%E5%AE%9D%E6%94%B6%E6%AC%BE%E7%A0%81.jpg" alt="支付宝收款码" style="zoom:25%;" /> | <img src="prod_pics/%E7%8C%B4%E5%93%A5AI_%E5%BE%AE%E4%BF%A1%E6%94%B6%E6%AC%BE%E7%A0%81.jpg" alt="微信收款码" style="zoom:25%;" /> |
 | :----------------------------------------------------------: | :----------------------------------------------------------- |
 
 ## 实时关注了解软件最新动态，扫码加WX: wx_hougeai ，备注：录课快剪。
 
-![猴哥AI微信号](prod_pics/%E7%8C%B4%E5%93%A5AI%E5%BE%AE%E4%BF%A1%E5%8F%B7.png)
+<img src="prod_pics/%E7%8C%B4%E5%93%A5AI%E5%BE%AE%E4%BF%A1%E5%8F%B7.png" alt="猴哥AI微信号" style="zoom:25%;" />
